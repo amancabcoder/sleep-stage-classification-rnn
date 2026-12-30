@@ -1,0 +1,5 @@
+Model,Test Loss,Accuracy (%),Macro Precision,Macro Recall,Macro F1,Weighted F1
+MLP,1.6925,29.17,0.234,0.289,0.2462,0.2686
+Vanilla RNN,1.53,30.0,0.188,0.192,0.1772,0.2733
+LSTM,1.3651,45.83,0.281,0.363,0.2781,0.3679
+GRU,1.2173,45.0,0.388,0.405,0.3632,0.4516

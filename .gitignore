@@ -1,0 +1,15 @@
+# Dataset files
+data/raw/
+data/preprocessed/
+*.edf
+*.npz
+
+# Python and notebook temporary files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
